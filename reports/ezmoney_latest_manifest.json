@@ -1,6 +1,6 @@
 [
   {
-    "refreshed_at": "2026-12-10T09:32:49+08:00",
+    "refreshed_at": "2026-12-11T12:27:32+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00403A",
@@ -10,15 +10,15 @@
     "info_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=63YTW#asset",
     "status": "ok",
     "row_count": 50,
-    "weight_sum": 81.98,
-    "as_of_datetime": "2026-12-09",
-    "edit_datetime": "2026-12-09T16:29:16",
-    "raw_html_path": "data/raw/ezmoney/20261210_093249_63YTW.html",
-    "csv_path": "data/processed/holdings_00403A_63YTW_20261210_093249.csv",
+    "weight_sum": 82.78,
+    "as_of_datetime": "2026-12-10",
+    "edit_datetime": "2026-12-10T16:18:27",
+    "raw_html_path": "data/raw/ezmoney/20261211_122732_63YTW.html",
+    "csv_path": "data/processed/holdings_00403A_63YTW_20261211_122732.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2026-12-10T09:32:49+08:00",
+    "refreshed_at": "2026-12-11T12:27:32+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00981A",
@@ -29,14 +29,14 @@
     "status": "ok",
     "row_count": 50,
     "weight_sum": 94.2,
-    "as_of_datetime": "2026-12-09",
-    "edit_datetime": "2026-12-09T16:29:17",
-    "raw_html_path": "data/raw/ezmoney/20261210_093252_49YTW.html",
-    "csv_path": "data/processed/holdings_00981A_49YTW_20261210_093252.csv",
+    "as_of_datetime": "2026-12-10",
+    "edit_datetime": "2026-12-10T17:04:06",
+    "raw_html_path": "data/raw/ezmoney/20261211_122736_49YTW.html",
+    "csv_path": "data/processed/holdings_00981A_49YTW_20261211_122736.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2026-12-10T09:32:49+08:00",
+    "refreshed_at": "2026-12-11T12:27:32+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00988A",
@@ -45,12 +45,12 @@
     "category": "海外主動式",
     "info_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=61YTW#asset",
     "status": "ok",
-    "row_count": 33,
-    "weight_sum": 95.12,
-    "as_of_datetime": "2026-12-08",
-    "edit_datetime": "2026-12-09T16:28:25",
-    "raw_html_path": "data/raw/ezmoney/20261210_093254_61YTW.html",
-    "csv_path": "data/processed/holdings_00988A_61YTW_20261210_093254.csv",
+    "row_count": 32,
+    "weight_sum": 94.74,
+    "as_of_datetime": "2026-12-09",
+    "edit_datetime": "2026-12-10T16:29:24",
+    "raw_html_path": "data/raw/ezmoney/20261211_122738_61YTW.html",
+    "csv_path": "data/processed/holdings_00988A_61YTW_20261211_122738.csv",
     "error": ""
   }
 ]
