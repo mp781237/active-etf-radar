@@ -490,6 +490,7 @@
 3653,2026-11-10,TWSE,TWD,5790.0,155.0,2.7507,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261110&type=ALLBUT0999&response=json,2026-11-11T02:42:16+08:00
 3653,2026-12-02,TWSE,TWD,5155.0,-150.0,-2.8275,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json,2026-12-02T17:05:10+08:00
 3653,2026-12-10,TWSE,TWD,5100.0,460.0,9.9138,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261210&type=ALLBUT0999&response=json,2026-12-11T12:27:48+08:00
+3653,2026-12-11,TWSE,TWD,4720.0,-380.0,-7.451,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261211&type=ALLBUT0999&response=json,2026-12-12T12:17:41+08:00
 3661,2026-09-01,TWSE,TWD,4275.0,200.0,4.908,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260901&type=ALLBUT0999&response=json,2026-09-01T23:28:42+08:00
 3661,2026-11-10,TWSE,TWD,3420.0,310.0,9.9678,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261110&type=ALLBUT0999&response=json,2026-11-11T02:42:16+08:00
 3661,2026-11-11,TWSE,TWD,3650.0,230.0,6.7251,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261111&type=ALLBUT0999&response=json,2026-11-12T02:43:59+08:00
@@ -547,6 +548,7 @@
 4904,2026-11-05,TWSE,TWD,112.5,-1.5,-1.3158,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261105&type=ALLBUT0999&response=json,2026-11-06T02:47:57+08:00
 4904,2026-11-19,TWSE,TWD,108.0,-1.0,-0.9174,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261119&type=ALLBUT0999&response=json,2026-11-20T03:30:19+08:00
 4904,2026-12-07,TWSE,TWD,105.0,2.0,1.9417,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261207&type=ALLBUT0999&response=json,2026-12-08T08:33:59+08:00
+4904,2026-12-11,TWSE,TWD,105.0,0.0,0.0,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261211&type=ALLBUT0999&response=json,2026-12-12T12:17:41+08:00
 4958,2026-07-24,TWSE,TWD,482.0,-24.0,-4.7431,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 4958,2026-08-03,TWSE,TWD,421.5,8.0,1.9347,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260803&type=ALLBUT0999&response=json,2026-08-04T00:00:31+08:00
 4958,2026-11-05,TWSE,TWD,394.0,-39.0,-9.0069,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261105&type=ALLBUT0999&response=json,2026-11-06T02:47:57+08:00
