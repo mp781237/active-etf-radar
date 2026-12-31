@@ -1,6 +1,6 @@
 [
   {
-    "refreshed_at": "2026-12-31T02:30:18+08:00",
+    "refreshed_at": "2027-01-01T02:51:24+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00403A",
@@ -10,15 +10,15 @@
     "info_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=63YTW#asset",
     "status": "ok",
     "row_count": 50,
-    "weight_sum": 83.6,
-    "as_of_datetime": "2026-12-30",
-    "edit_datetime": "2026-12-30T16:17:48",
-    "raw_html_path": "data/raw/ezmoney/20261231_023018_63YTW.html",
-    "csv_path": "data/processed/holdings_00403A_63YTW_20261231_023018.csv",
+    "weight_sum": 83.91,
+    "as_of_datetime": "2026-12-31",
+    "edit_datetime": "2026-12-31T17:09:09",
+    "raw_html_path": "data/raw/ezmoney/20270101_025124_63YTW.html",
+    "csv_path": "data/processed/holdings_00403A_63YTW_20270101_025124.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2026-12-31T02:30:18+08:00",
+    "refreshed_at": "2027-01-01T02:51:24+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00981A",
@@ -28,15 +28,15 @@
     "info_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=49YTW#asset",
     "status": "ok",
     "row_count": 50,
-    "weight_sum": 92.76,
-    "as_of_datetime": "2026-12-30",
-    "edit_datetime": "2026-12-30T16:28:32",
-    "raw_html_path": "data/raw/ezmoney/20261231_023022_49YTW.html",
-    "csv_path": "data/processed/holdings_00981A_49YTW_20261231_023022.csv",
+    "weight_sum": 93.38,
+    "as_of_datetime": "2026-12-31",
+    "edit_datetime": "2026-12-31T16:35:15",
+    "raw_html_path": "data/raw/ezmoney/20270101_025128_49YTW.html",
+    "csv_path": "data/processed/holdings_00981A_49YTW_20270101_025128.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2026-12-31T02:30:18+08:00",
+    "refreshed_at": "2027-01-01T02:51:24+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00988A",
@@ -46,11 +46,11 @@
     "info_url": "https://www.ezmoney.com.tw/ETF/Fund/Info?FundCode=61YTW#asset",
     "status": "ok",
     "row_count": 32,
-    "weight_sum": 95.04,
-    "as_of_datetime": "2026-12-29",
-    "edit_datetime": "2026-12-30T16:30:17",
-    "raw_html_path": "data/raw/ezmoney/20261231_023024_61YTW.html",
-    "csv_path": "data/processed/holdings_00988A_61YTW_20261231_023024.csv",
+    "weight_sum": 95.71,
+    "as_of_datetime": "2026-12-30",
+    "edit_datetime": "2026-12-31T16:13:51",
+    "raw_html_path": "data/raw/ezmoney/20270101_025131_61YTW.html",
+    "csv_path": "data/processed/holdings_00988A_61YTW_20270101_025131.csv",
     "error": ""
   }
 ]

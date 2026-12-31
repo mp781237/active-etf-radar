@@ -33,6 +33,7 @@
 1303,2026-11-26,TWSE,TWD,244.0,17.5,7.7263,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261126&type=ALLBUT0999&response=json,2026-11-27T04:13:37+08:00
 1303,2026-12-17,TWSE,TWD,215.5,19.5,9.949,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json,2026-12-18T01:14:30+08:00
 1319,2026-12-22,TWSE,TWD,77.6,2.5,3.3289,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261222&type=ALLBUT0999&response=json,2026-12-23T01:59:53+08:00
+1319,2026-12-31,TWSE,TWD,79.7,4.0,5.284,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 1476,2026-12-02,TWSE,TWD,385.0,-2.0,-0.5168,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json,2026-12-02T17:05:10+08:00
 1476,2026-12-08,TWSE,TWD,401.5,36.5,10.0,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261208&type=ALLBUT0999&response=json,2026-12-09T06:27:04+08:00
 1477,2026-11-27,TWSE,TWD,235.0,2.0,0.8584,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261127&type=ALLBUT0999&response=json,2026-11-28T04:00:25+08:00
@@ -61,6 +62,7 @@
 2049,2026-08-04,TWSE,TWD,332.0,0.0,0.0,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json,2026-08-04T23:42:19+08:00
 2049,2026-12-18,TWSE,TWD,348.0,27.5,8.5803,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261218&type=ALLBUT0999&response=json,2026-12-19T00:49:15+08:00
 2049,2026-12-21,TWSE,TWD,382.5,34.5,9.9138,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261221&type=ALLBUT0999&response=json,2026-12-22T04:18:05+08:00
+2049,2026-12-31,TWSE,TWD,396.5,10.5,2.7202,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 2059,2026-07-27,TWSE,TWD,8275.0,540.0,6.9813,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260727&type=ALLBUT0999&response=json,2026-07-27T22:12:40+08:00
 2059,2026-08-04,TWSE,TWD,9495.0,860.0,9.9595,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json,2026-08-04T23:42:19+08:00
 2059,2026-08-18,TWSE,TWD,14370.0,620.0,4.5091,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260818&type=ALLBUT0999&response=json,2026-08-18T19:44:14+08:00
@@ -79,6 +81,7 @@
 2301,2026-12-24,TWSE,TWD,215.0,14.0,6.9652,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json,2026-12-25T01:48:23+08:00
 2301,2026-12-28,TWSE,TWD,215.5,0.5,0.2326,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261228&type=ALLBUT0999&response=json,2026-12-29T05:33:07+08:00
 2301,2026-12-29,TWSE,TWD,230.0,14.5,6.7285,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261229&type=ALLBUT0999&response=json,2026-12-30T02:54:46+08:00
+2301,2026-12-31,TWSE,TWD,229.5,3.5,1.5487,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 2303,2026-07-24,TWSE,TWD,128.0,-10.5,-7.5812,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 2303,2026-08-05,TWSE,TWD,122.0,3.5,2.9536,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260805&type=ALLBUT0999&response=json,2026-08-06T00:21:39+08:00
 2303,2026-08-10,TWSE,TWD,123.0,7.0,6.0345,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260810&type=ALLBUT0999&response=json,2026-08-10T20:02:25+08:00
@@ -187,6 +190,7 @@
 2345,2026-12-16,TWSE,TWD,1700.0,115.0,7.2555,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json,2026-12-17T04:19:37+08:00
 2345,2026-12-17,TWSE,TWD,1830.0,130.0,7.6471,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json,2026-12-18T01:14:30+08:00
 2345,2026-12-21,TWSE,TWD,1840.0,0.0,0.0,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261221&type=ALLBUT0999&response=json,2026-12-22T04:18:05+08:00
+2345,2026-12-31,TWSE,TWD,1875.0,170.0,9.9707,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 2351,2026-12-02,TWSE,TWD,127.0,-3.5,-2.682,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json,2026-12-02T17:05:10+08:00
 2357,2026-07-24,TWSE,TWD,771.0,2.0,0.2601,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 2357,2026-08-18,TWSE,TWD,910.0,-28.0,-2.9851,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260818&type=ALLBUT0999&response=json,2026-08-18T19:44:14+08:00
@@ -305,6 +309,7 @@
 2455,2026-12-02,TWSE,TWD,337.0,-10.0,-2.8818,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json,2026-12-02T17:05:10+08:00
 2455,2026-12-08,TWSE,TWD,332.5,19.0,6.0606,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261208&type=ALLBUT0999&response=json,2026-12-09T06:27:04+08:00
 2455,2026-12-23,TWSE,TWD,266.5,-29.5,-9.9662,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&type=ALLBUT0999&response=json,2026-12-24T01:56:02+08:00
+2464,2026-12-31,TWSE,TWD,207.5,4.0,1.9656,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 2474,2026-12-16,TWSE,TWD,207.5,5.0,2.4691,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json,2026-12-17T04:19:37+08:00
 2481,2026-07-31,TWSE,TWD,117.5,10.5,9.8131,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260731&type=ALLBUT0999&response=json,2026-08-01T17:16:25+08:00
 2481,2026-08-11,TWSE,TWD,141.5,4.0,2.9091,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260811&type=ALLBUT0999&response=json,2026-08-11T20:00:13+08:00
@@ -478,6 +483,7 @@
 3105,2026-11-30,TPEX,TWD,488.5,44.0,9.8988,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F11%2F30&id=&response=json,2026-12-01T08:07:49+08:00
 3105,2026-12-16,TPEX,TWD,532.0,31.0,6.1876,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F16&id=&response=json,2026-12-17T04:19:37+08:00
 3105,2026-12-24,TPEX,TWD,537.0,19.0,3.668,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&id=&response=json,2026-12-25T01:48:23+08:00
+3105,2026-12-31,TPEX,TWD,562.0,-4.0,-0.7067,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F31&id=&response=json,2027-01-01T02:51:41+08:00
 3131,2026-09-23,TPEX,TWD,2365.0,-45.0,-1.8672,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F09%2F23&id=&response=json,2026-09-23T23:28:05+08:00
 3167,2026-11-13,TWSE,TWD,824.0,-55.0,-6.2571,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261113&type=ALLBUT0999&response=json,2026-11-14T02:34:11+08:00
 3167,2026-12-03,TWSE,TWD,738.0,67.0,9.9851,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261203&type=ALLBUT0999&response=json,2026-12-03T21:32:36+08:00
@@ -491,6 +497,7 @@
 3189,2026-10-14,TWSE,TWD,1050.0,10.0,0.9615,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261014&type=ALLBUT0999&response=json,2026-10-14T23:50:52+08:00
 3189,2026-10-16,TWSE,TWD,1000.0,21.0,2.145,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261016&type=ALLBUT0999&response=json,2026-10-16T23:23:59+08:00
 3189,2026-12-02,TWSE,TWD,580.0,-27.0,-4.4481,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&type=ALLBUT0999&response=json,2026-12-02T17:05:10+08:00
+3189,2026-12-31,TWSE,TWD,393.5,-2.0,-0.5057,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 3231,2026-07-24,TWSE,TWD,179.0,5.5,3.17,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 3231,2026-07-31,TWSE,TWD,176.0,16.0,10.0,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260731&type=ALLBUT0999&response=json,2026-08-01T22:49:25+08:00
 3231,2026-08-04,TWSE,TWD,195.0,9.0,4.8387,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json,2026-08-04T23:42:19+08:00
@@ -543,6 +550,7 @@
 3491,2026-12-08,TPEX,TWD,1615.0,145.0,9.8639,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F08&id=&response=json,2026-12-09T06:27:04+08:00
 3491,2026-12-15,TPEX,TWD,1430.0,50.0,3.6232,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F15&id=&response=json,2026-12-15T16:43:43+08:00
 3491,2026-12-22,TPEX,TWD,1620.0,20.0,1.25,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F22&id=&response=json,2026-12-23T01:59:53+08:00
+3491,2026-12-31,TPEX,TWD,1530.0,40.0,2.6846,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F31&id=&response=json,2027-01-01T02:51:41+08:00
 3529,2026-12-03,TPEX,TWD,2360.0,190.0,8.7558,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F03&id=&response=json,2026-12-03T21:32:36+08:00
 3529,2026-12-08,TPEX,TWD,2950.0,100.0,3.5088,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F08&id=&response=json,2026-12-09T06:27:04+08:00
 3529,2026-12-22,TPEX,TWD,4025.0,210.0,5.5046,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F22&id=&response=json,2026-12-23T01:59:53+08:00
@@ -605,6 +613,7 @@
 3697 JP,2026-12-21,JP,JPY,1285.5,68.0,5.5852,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/3697.T?period1=1797120000&period2=1798070400&interval=1d&events=history,2026-12-23T01:59:53+08:00
 3697 JP,2026-12-23,JP,JPY,1252.5,-12.0,-0.949,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/3697.T?period1=1797292800&period2=1798243200&interval=1d&events=history,2026-12-25T01:48:23+08:00
 3697 JP,2026-12-24,JP,JPY,1301.0,48.5,3.8723,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/3697.T?period1=1797379200&period2=1798329600&interval=1d&events=history,2026-12-29T05:33:07+08:00
+3697 JP,2026-12-30,JP,JPY,1394.5,69.5,5.2453,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/3697.T?period1=1797897600&period2=1798848000&interval=1d&events=history,2027-01-01T02:51:41+08:00
 3711,2026-07-24,TWSE,TWD,613.0,-36.0,-5.547,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 3711,2026-08-04,TWSE,TWD,585.0,-25.0,-4.0984,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json,2026-08-04T23:42:19+08:00
 3711,2026-08-10,TWSE,TWD,630.0,45.0,7.6923,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260810&type=ALLBUT0999&response=json,2026-08-10T20:02:25+08:00
@@ -663,6 +672,7 @@
 5274,2026-12-17,TPEX,TWD,12825.0,1165.0,9.9914,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F17&id=&response=json,2026-12-18T01:14:30+08:00
 5274,2026-12-22,TPEX,TWD,11800.0,-85.0,-0.7152,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F22&id=&response=json,2026-12-23T01:59:53+08:00
 5289,2026-12-23,TPEX,TWD,833.0,7.0,0.8475,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F23&id=&response=json,2026-12-24T01:56:02+08:00
+5289,2026-12-31,TPEX,TWD,796.0,7.0,0.8872,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F31&id=&response=json,2027-01-01T02:51:41+08:00
 5347,2026-07-31,TPEX,TWD,151.5,13.5,9.7826,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F07%2F31&id=&response=json,2026-08-01T22:49:25+08:00
 5347,2026-12-16,TPEX,TWD,111.5,5.5,5.1887,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F16&id=&response=json,2026-12-17T04:19:37+08:00
 5434,2026-11-24,TWSE,TWD,444.0,37.5,9.2251,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261124&type=ALLBUT0999&response=json,2026-11-25T05:19:18+08:00
@@ -727,6 +737,7 @@
 6285,2026-07-24,TWSE,TWD,249.5,-9.0,-3.4816,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260724&type=ALLBUT0999&response=json,2026-07-26T23:06:18+08:00
 6285,2026-08-04,TWSE,TWD,252.5,13.5,5.6485,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260804&type=ALLBUT0999&response=json,2026-08-04T23:42:19+08:00
 6285,2026-12-17,TWSE,TWD,255.5,23.0,9.8925,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261217&type=ALLBUT0999&response=json,2026-12-18T01:14:30+08:00
+6285,2026-12-31,TWSE,TWD,288.0,16.5,6.0773,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 6324 JP,2026-12-18,JP,JPY,5980.0,3.0,0.0502,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/6324.T?period1=1796860800&period2=1797811200&interval=1d&events=history,2026-12-22T04:18:05+08:00
 6324 JP,2026-12-28,JP,JPY,6745.0,255.0,3.9291,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/6324.T?period1=1797724800&period2=1798675200&interval=1d&events=history,2026-12-30T02:54:46+08:00
 6324 JP,2026-12-29,JP,JPY,7100.0,355.0,5.2632,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/6324.T?period1=1797811200&period2=1798761600&interval=1d&events=history,2026-12-31T02:30:33+08:00
@@ -743,6 +754,7 @@
 6505,2026-12-23,TWSE,TWD,75.0,1.3,1.7639,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&type=ALLBUT0999&response=json,2026-12-24T01:56:02+08:00
 6505,2026-12-24,TWSE,TWD,76.6,1.6,2.1333,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json,2026-12-25T01:48:23+08:00
 6505,2026-12-30,TWSE,TWD,82.1,4.1,5.2564,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261230&type=ALLBUT0999&response=json,2026-12-31T02:30:33+08:00
+6505,2026-12-31,TWSE,TWD,79.3,-2.8,-3.4105,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 6510,2026-10-12,TPEX,TWD,3420.0,100.0,3.012,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F10%2F12&id=&response=json,2026-10-13T04:19:21+08:00
 6510,2026-11-10,TPEX,TWD,2785.0,250.0,9.8619,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F11%2F10&id=&response=json,2026-11-11T02:42:16+08:00
 6510,2026-11-11,TPEX,TWD,3060.0,275.0,9.8743,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F11%2F11&id=&response=json,2026-11-12T02:43:59+08:00
@@ -819,6 +831,7 @@
 8046,2026-10-28,TWSE,TWD,1300.0,45.0,3.5857,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261028&type=ALLBUT0999&response=json,2026-10-29T01:11:15+08:00
 8046,2026-11-11,TWSE,TWD,1080.0,75.0,7.4627,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261111&type=ALLBUT0999&response=json,2026-11-12T02:43:59+08:00
 8046,2026-11-26,TWSE,TWD,731.0,66.0,9.9248,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261126&type=ALLBUT0999&response=json,2026-11-27T04:13:37+08:00
+8046,2026-12-31,TWSE,TWD,484.5,-6.5,-1.3238,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&type=ALLBUT0999&response=json,2027-01-01T02:51:41+08:00
 8069,2026-12-15,TPEX,TWD,132.0,-3.5,-2.583,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F15&id=&response=json,2026-12-15T16:43:43+08:00
 8069,2026-12-18,TPEX,TWD,137.5,3.0,2.2305,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F18&id=&response=json,2026-12-19T00:49:15+08:00
 8150,2026-08-18,TWSE,TWD,89.1,-2.4,-2.623,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260818&type=ALLBUT0999&response=json,2026-08-18T19:44:14+08:00
@@ -826,6 +839,7 @@
 8299,2026-08-04,TPEX,TWD,1820.0,60.0,3.4091,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F04&id=&response=json,2026-08-04T23:42:19+08:00
 8299,2026-10-28,TPEX,TWD,2040.0,130.0,6.8063,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F10%2F28&id=&response=json,2026-10-29T01:11:15+08:00
 8299,2026-12-02,TPEX,TWD,1770.0,-60.0,-3.2787,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F02&id=&response=json,2026-12-02T17:05:10+08:00
+8299,2026-12-31,TPEX,TWD,1845.0,40.0,2.2161,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F31&id=&response=json,2027-01-01T02:51:41+08:00
 8436,2026-08-24,TPEX,TWD,124.0,-1.5,-1.1952,TPEX,https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F08%2F24&id=&response=json,2026-08-24T19:46:49+08:00
 8996,2026-08-05,TWSE,TWD,1035.0,5.0,0.4854,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260805&type=ALLBUT0999&response=json,2026-08-06T00:21:39+08:00
 8996,2026-08-14,TWSE,TWD,1280.0,-5.0,-0.3891,TWSE,https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20260814&type=ALLBUT0999&response=json,2026-08-14T19:59:55+08:00
@@ -1047,6 +1061,7 @@ OKTA US,2026-09-17,US,USD,190.02,1.9,1.01,Yahoo Finance,https://query1.finance.y
 OKTA US,2026-09-29,US,USD,204.88,2.7,1.3354,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/OKTA?period1=1789948800&period2=1790899200&interval=1d&events=history,2026-10-01T00:50:36+08:00
 OKTA US,2026-10-06,US,USD,218.67,0.38,0.1741,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/OKTA?period1=1790553600&period2=1791504000&interval=1d&events=history,2026-10-08T01:50:48+08:00
 OKTA US,2026-10-12,US,USD,227.08,-5.05,-2.1755,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/OKTA?period1=1791072000&period2=1792022400&interval=1d&events=history,2026-10-14T02:22:05+08:00
+OKTA US,2026-12-30,US,USD,254.05,11.55,4.7629,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/OKTA?period1=1797897600&period2=1798848000&interval=1d&events=history,2027-01-01T02:51:41+08:00
 PANW US,2026-07-31,US,USD,331.83,6.15,1.8884,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/PANW?period1=1784764800&period2=1785715200&interval=1d&events=history,2026-08-01T17:16:25+08:00
 PANW US,2026-08-05,US,USD,364.745,-1.595,-0.4354,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/PANW?period1=1785196800&period2=1786147200&interval=1d&events=history,2026-08-06T00:21:39+08:00
 PANW US,2026-08-06,US,USD,359.49,-3.17,-0.8741,Yahoo Finance,https://query1.finance.yahoo.com/v8/finance/chart/PANW?period1=1785283200&period2=1786233600&interval=1d&events=history,2026-08-07T20:00:19+08:00
