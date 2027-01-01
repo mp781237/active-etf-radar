@@ -1,6 +1,6 @@
 [
   {
-    "refreshed_at": "2027-01-01T02:51:24+08:00",
+    "refreshed_at": "2027-01-02T02:53:37+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00403A",
@@ -13,12 +13,12 @@
     "weight_sum": 83.91,
     "as_of_datetime": "2026-12-31",
     "edit_datetime": "2026-12-31T17:09:09",
-    "raw_html_path": "data/raw/ezmoney/20270101_025124_63YTW.html",
-    "csv_path": "data/processed/holdings_00403A_63YTW_20270101_025124.csv",
+    "raw_html_path": "data/raw/ezmoney/20270102_025337_63YTW.html",
+    "csv_path": "data/processed/holdings_00403A_63YTW_20270102_025337.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2027-01-01T02:51:24+08:00",
+    "refreshed_at": "2027-01-02T02:53:37+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00981A",
@@ -31,12 +31,12 @@
     "weight_sum": 93.38,
     "as_of_datetime": "2026-12-31",
     "edit_datetime": "2026-12-31T16:35:15",
-    "raw_html_path": "data/raw/ezmoney/20270101_025128_49YTW.html",
-    "csv_path": "data/processed/holdings_00981A_49YTW_20270101_025128.csv",
+    "raw_html_path": "data/raw/ezmoney/20270102_025341_49YTW.html",
+    "csv_path": "data/processed/holdings_00981A_49YTW_20270102_025341.csv",
     "error": ""
   },
   {
-    "refreshed_at": "2027-01-01T02:51:24+08:00",
+    "refreshed_at": "2027-01-02T02:53:37+08:00",
     "source_site": "EZMoney",
     "source_route": "ETF/Fund/Info DataAsset",
     "etf_code": "00988A",
@@ -49,8 +49,8 @@
     "weight_sum": 95.71,
     "as_of_datetime": "2026-12-30",
     "edit_datetime": "2026-12-31T16:13:51",
-    "raw_html_path": "data/raw/ezmoney/20270101_025131_61YTW.html",
-    "csv_path": "data/processed/holdings_00988A_61YTW_20270101_025131.csv",
+    "raw_html_path": "data/raw/ezmoney/20270102_025343_61YTW.html",
+    "csv_path": "data/processed/holdings_00988A_61YTW_20270102_025343.csv",
     "error": ""
   }
 ]
